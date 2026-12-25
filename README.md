@@ -12,9 +12,11 @@
 
 ---
 
-I'm a software engineer based in India, building AI applications, backend services, and web experiences. My recent work explores how language models can answer questions using documents and connected metadata—with evidence people can inspect.
+I'm a software engineer based in India who builds AI applications, backend services, and web experiences. My recent work explores document-grounded question answering and connected metadata, with evidence people can inspect.
 
-I enjoy working through the whole system: shaping the data, designing APIs, building the interface, and checking how it behaves on real questions.
+I enjoy working across the whole system—from shaping data and designing APIs to building interfaces and testing how they behave on real questions.
+
+**Explore:** [Featured projects](#what-im-building) · [Engineering approach](#my-engineering-approach) · [Toolkit](#toolkit) · [Beyond AI](#beyond-ai)
 
 ## What I'm building
 
@@ -24,10 +26,13 @@ I enjoy working through the whole system: shaping the data, designing APIs, buil
 
 A conversational assistant for a fictional university's handbooks, covering admissions, academics, campus services, and placements.
 
-- Combines exact record lookups with keyword and semantic retrieval.
-- Returns citations down to the PDF page, section, and supporting quote.
-- Handles follow-up questions, missing context, and gaps in the available evidence.
-- Includes saved-answer grading, regression cases, and browser-based evaluation.
+**Retrieval:** Combines exact record lookups with keyword and semantic retrieval.
+
+**Evidence:** Returns citations to the PDF page, section, and supporting quote.
+
+**Conversation:** Handles follow-up questions, missing context, and gaps in the available evidence.
+
+**Evaluation:** Includes saved-answer grading, regression cases, and browser-based evaluation.
 
 `Python` · `Starlette` · `SQLite` · `Streamlit` · `Ollama` · `Playwright`
 
@@ -37,10 +42,13 @@ A conversational assistant for a fictional university's handbooks, covering admi
 
 A Python proof of concept that models a fictional retail platform's sources, tables, views, and columns as a graph.
 
-- Traverses upstream and downstream dependencies across pipeline layers.
-- Derives source attribution from graph relationships.
-- Grounds natural-language answers in object metadata, business terms, and lineage.
-- Exposes graph and chat capabilities through HTTP APIs.
+**Lineage:** Traverses upstream and downstream dependencies across pipeline layers.
+
+**Attribution:** Derives source attribution from graph relationships.
+
+**Grounded answers:** Uses object metadata, business terms, and lineage to answer natural-language questions.
+
+**APIs:** Exposes graph and chat capabilities through HTTP APIs.
 
 `Python` · `FastAPI` · `NetworkX` · `Ollama`
 
